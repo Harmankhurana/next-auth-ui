@@ -23,7 +23,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <div className="border-b p-4">Authentication UI</div>
+        {children}
+        <div className="border-t p-4">Authentication Footer</div>
+      </body>
     </html>
   );
 }
